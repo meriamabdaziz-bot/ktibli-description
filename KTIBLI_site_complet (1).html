@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KTIBLI accompagne les auteurs tunisiens de l'idée à la publication.">
+  <title>KTIBLI — Donnez vie à votre livre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbf8f3;color:#24231f;font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.site-header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fbf8f3;position:sticky;top:0;z-index:10;border-bottom:1px solid #eae3d9}.logo{font-weight:700;font-size:25px;letter-spacing:-1.5px;line-height:1;color:#283d35}.logo span{color:#bd765d}.logo small{display:block;font-size:8px;letter-spacing:2px;margin-top:7px;color:#82796f}.site-header nav{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:600}.site-header nav a:hover,.text-link:hover{color:#bd765d}.nav-cta{background:#283d35;color:white;padding:11px 20px;border-radius:4px}.menu-toggle{display:none;background:none;border:0;font-size:24px}.hero{min-height:610px;padding:90px 10%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;background:#f1e9df}.eyebrow{font-size:10px;letter-spacing:2.2px;font-weight:700;color:#b56f56;margin:0 0 17px}.hero h1,h2{font-family:"Playfair Display",serif;line-height:1.12;font-weight:600}.hero h1{font-size:clamp(43px,5vw,66px);margin:0 0 22px;letter-spacing:-1.5px}.hero h1 em{color:#b66f55;font-weight:600}.hero-text{max-width:510px;color:#68645e;font-size:16px}.hero-actions{display:flex;align-items:center;gap:25px;margin-top:30px}.button{border:0;display:inline-block;padding:14px 23px;font:600 13px "DM Sans";cursor:pointer;border-radius:3px;transition:.2s}.primary{background:#283d35;color:#fff}.primary:hover{background:#b66f55;transform:translateY(-2px)}.text-link{font-size:13px;font-weight:700}.hero-note{font-size:11px;color:#777;margin-top:35px}.dot,.online{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a2aa78;margin-right:8px}.hero-art{height:390px;position:relative;display:flex;align-items:center;justify-content:center;background:#d8c5b0;border-radius:48% 48% 4px 4px;overflow:hidden}.sun{position:absolute;width:210px;height:210px;border-radius:50%;background:#e9d8bf;top:30px;right:45px}.book{position:absolute;bottom:65px;box-shadow:12px 15px 25px #66513b35;border-radius:4px 8px 8px 4px}.book-one{z-index:3;width:155px;height:220px;background:#314b40;color:#f7eee2;padding:35px 18px;font:700 28px "Playfair Display";transform:rotate(-7deg);left:22%;display:flex;flex-direction:column;justify-content:center}.book-one small{font:11px "DM Sans";margin-top:12px}.book-two{width:140px;height:190px;background:#bb765c;left:48%;transform:rotate(8deg)}.book-three{width:120px;height:170px;background:#e9dfd0;left:58%;transform:rotate(17deg)}.plant{position:absolute;right:12%;bottom:40px;font-size:85px;color:#52634b}.trust-strip{padding:21px 9%;display:flex;justify-content:space-around;gap:20px;background:#283d35;color:#e8e2d9;font-size:10px;letter-spacing:1.6px}.section{padding:95px 10%}.section-heading{max-width:680px;margin-bottom:42px}.section-heading h2,.ai-copy h2,.contact h2{font-size:clamp(32px,4vw,46px);margin:0 0 15px}.section-heading>p:last-child{color:#77736d}.centered{text-align:center;margin-left:auto;margin-right:auto}.problem-grid,.feature-grid,.data-grid,.ethics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.problem-card,.feature,.data-grid article,.ethics-grid article{background:#fff;padding:30px;border:1px solid #eee8df}.problem-card .number{font-size:12px;color:#b66f55;font-weight:700}.problem-card h3,.feature h3,.data-grid h3,.ethics-grid h3{font:600 21px "Playfair Display";margin:20px 0 10px}.problem-card p,.feature p,.data-grid p,.ethics-grid p{font-size:13px;color:#77736d;margin:0}.problem-card.featured{background:#283d35;color:white}.problem-card.featured p{color:#d5d9d4}.tinted{background:#f2eee8}.feature{padding:35px 30px;min-height:270px}.feature-icon{width:48px;height:48px;border-radius:50%;background:#f1e8df;color:#b66f55;display:grid;place-items:center;font:700 20px "Playfair Display"}.feature-tag{font-size:9px!important;letter-spacing:1.5px;color:#b66f55!important;margin-top:25px!important}.feature h3{margin:8px 0 12px}.value-line{display:flex;gap:30px;align-items:center;padding:25px 30px;margin-top:20px;background:#e7ded2;font-size:13px}.value-line strong{white-space:nowrap;color:#283d35}.value-line span{color:#625e57}.steps{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.step{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:65px}.step b{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#283d35;color:#fff;font-size:12px}.step span{font-size:11px;font-weight:700}.steps>i{color:#b66f55;font-style:normal}.ai-section{display:grid;grid-template-columns:1fr .85fr;gap:70px;align-items:center;background:#283d35;color:#f9f5ef}.ai-copy .eyebrow{color:#d9a18a}.ai-copy h2{font-size:43px}.ai-copy>p:not(.eyebrow){color:#d2d7d1;font-size:14px}.check-list{padding-left:18px;color:#e9e8df;font-size:13px}.check-list li{margin:9px 0}.small-note{font-size:10px!important;color:#b9c2ba!important;margin-top:25px}.assistant-card{background:#fff;color:#282720;padding:27px;border-radius:8px;box-shadow:0 20px 50px #17251f55}.assistant-top{display:flex;align-items:center;gap:12px;margin-bottom:25px}.avatar{width:40px;height:40px;border-radius:50%;background:#e9ddd0;color:#283d35;display:grid;place-items:center;font:700 21px "Playfair Display"}.assistant-top strong,.assistant-top small{display:block}.assistant-top strong{font-size:13px}.assistant-top small{font-size:10px;color:#999}.online{margin-left:auto;background:#83a17b}.assistant-card label,.contact form label{display:block;font-size:11px;font-weight:700;margin:13px 0 6px}.assistant-card textarea,.contact textarea,.contact input{width:100%;border:1px solid #e5ded5;padding:12px;font:12px "DM Sans";resize:vertical;border-radius:3px;background:#fff}.full{width:100%;text-align:center;margin-top:13px}.suggestion{margin-top:14px;padding:14px;background:#f5f1eb;color:#6a665f;font-size:12px;min-height:55px;border-left:3px solid #bd765d}.privacy-note{display:block;font-size:9px;color:#999;margin-top:12px}.data-grid{grid-template-columns:repeat(3,1fr)}.data-grid article{padding:26px}.data-grid h3{margin-top:0}.disclaimer{font-size:10px;color:#8a837a;margin-top:20px}.flow{max-width:680px;margin:auto;text-align:center}.flow-box,.flow-result{padding:18px 22px;background:white;border:1px solid #e6ded4;border-radius:5px;max-width:440px;margin:auto}.flow-box b,.flow-box span,.flow-result b,.flow-result span{display:block}.flow-box b,.flow-result b{font:600 18px "Playfair Display";color:#283d35}.flow-box span,.flow-result span{font-size:11px;color:#777}.main-flow{background:#e9dfd3;border-color:#d8c6b2}.flow-arrow{padding:8px;color:#b66f55;font-size:23px}.flow-split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.flow-split .flow-box{width:100%;height:100%}.flow-result{background:#283d35;color:white}.flow-result b{color:#fff}.flow-result span{color:#d5d9d4}.scenario{display:grid;grid-template-columns:.8fr 1.2fr;background:#fff;border:1px solid #eee8df}.scenario-quote{background:#b9755c;color:white;padding:38px;font:600 25px "Playfair Display";display:flex;align-items:center}.scenario-content{padding:28px 35px}.scenario-content p{font-size:13px;color:#716d66;margin:9px 0}.ethics-grid{grid-template-columns:1fr 1fr}.ethics-grid article>span{font-size:25px}.ethics-grid h3{margin:10px 0}.ethics-grid b{display:block;font-size:12px;color:#283d35;margin-top:17px}.checklist{border-top:1px solid #e6ded4}.checklist>div{display:grid;grid-template-columns:25px 1fr auto;gap:10px;padding:17px 5px;border-bottom:1px solid #e6ded4;color:#668064}.checklist span{color:#3f3c37;font-size:13px}.checklist small{font-size:10px;color:#b66f55}.contact{padding:75px 10%;background:#283d35;color:white;display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center}.contact .eyebrow{color:#d9a18a}.contact h2{font-size:48px}.contact>div>p:last-child{color:#c8d0c8;font-size:13px;max-width:430px}.contact form{background:#fff;color:#24231f;padding:25px;border-radius:5px}.contact form label{color:#4e4b45}.light{background:#bd765d;color:white}.light:hover{background:#283d35}.form-message{font-size:11px;color:#526b4d;min-height:16px}footer{padding:28px 8%;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:10px;color:#817a71}.footer-logo{font-size:20px}footer p{margin:0}footer>a:last-child{font-weight:700}
+@media(max-width:800px){.site-header{padding:0 6%}.menu-toggle{display:block}.site-header nav{display:none;position:absolute;top:81px;left:0;right:0;background:#fbf8f3;padding:20px 7%;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid #e5ded5}.site-header nav.open{display:flex}.hero{grid-template-columns:1fr;padding:65px 8%}.hero-art{height:300px}.trust-strip{flex-wrap:wrap;text-align:center}.section{padding:70px 7%}.problem-grid,.feature-grid,.data-grid{grid-template-columns:1fr}.ai-section{grid-template-columns:1fr;gap:35px}.steps{justify-content:center;gap:13px}.steps>i{display:none}.step{min-width:75px}.scenario{grid-template-columns:1fr}.scenario-quote{padding:25px}.contact{grid-template-columns:1fr;gap:25px;padding:65px 7%}.ethics-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}.value-line{display:block}.value-line span{display:block;margin-top:8px}}
+@media(max-width:420px){.hero h1{font-size:42px}.hero-actions{align-items:flex-start;flex-direction:column}.hero-art{height:260px}.book-one{width:125px;height:185px}.book-two{height:155px;width:115px}.book-three{height:135px;width:100px}.checklist>div{grid-template-columns:20px 1fr}.checklist small{grid-column:2}.ai-copy h2,.contact h2{font-size:36px}}
+
+  </style>
+
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#accueil">KTI<span>BLI</span><small>ÉCRIRE. CORRIGER. PUBLIER.</small></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+  <nav id="navigation">
+    <a href="#services">Services</a><a href="#parcours">Notre méthode</a>
+    <a href="#ia">Assistant IA</a><a href="#apropos">Notre projet</a><a class="nav-cta" href="#contact">Commencer</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-copy">
+    <p class="eyebrow">LA PLATEFORME DES AUTEURS EN TUNISIE</p>
+    <h1>Votre histoire mérite<br><em>de devenir un livre.</em></h1>
+    <p class="hero-text">KTIBLI vous accompagne à chaque étape : de votre première idée jusqu'à l'impression et la vente de votre ouvrage.</p>
+    <div class="hero-actions"><a class="button primary" href="#contact">Présenter mon projet</a><a class="text-link" href="#parcours">Découvrir le parcours ↗</a></div>
+    <div class="hero-note"><span class="dot"></span> Un accompagnement humain, enrichi par l'intelligence artificielle.</div>
+  </div>
+  <div class="hero-art" aria-label="Illustration de livres"><div class="sun"></div><div class="book book-one">KTIBLI<br><small>Votre histoire</small></div><div class="book book-two"></div><div class="book book-three"></div><div class="plant">✳</div></div>
+</section>
+
+<section class="trust-strip"><span>UNE IDÉE À FAIRE GRANDIR</span><span>ACCOMPAGNEMENT LOCAL</span><span>IA + EXPERTISE HUMAINE</span></section>
+
+<section class="section" id="apropos">
+  <div class="section-heading"><p class="eyebrow">01 — LE BESOIN</p><h2>Écrire un livre ne devrait<br>pas être un parcours compliqué.</h2></div>
+  <div class="problem-grid">
+    <article class="problem-card"><span class="number">01</span><h3>Le problème</h3><p>Les auteurs débutants peuvent avoir des difficultés à organiser leurs idées, corriger leur texte, trouver un éditeur et connaître les coûts de publication.</p></article>
+    <article class="problem-card"><span class="number">02</span><h3>Notre cible</h3><p>Les étudiants, écrivains débutants et auteurs indépendants en Tunisie qui souhaitent transformer un manuscrit en livre.</p></article>
+    <article class="problem-card featured"><span class="number">03</span><h3>Notre solution</h3><p>Une plateforme tunisienne qui rassemble les outils d'écriture, la correction, les conseils de publication et la mise en relation avec des partenaires locaux.</p></article>
+  </div>
+</section>
+
+<section class="section tinted" id="services">
+  <div class="section-heading centered"><p class="eyebrow">02 — NOS FONCTIONNALITÉS</p><h2>Tout ce qu'il faut, au même endroit.</h2><p>Trois fonctionnalités principales pour simplifier le parcours de l'auteur.</p></div>
+  <div class="feature-grid">
+    <article class="feature"><div class="feature-icon">✍</div><p class="feature-tag">01 / CRÉATION</p><h3>Écriture & organisation</h3><p>Construire un plan, organiser les chapitres et développer une idée avec des conseils adaptés.</p></article>
+    <article class="feature"><div class="feature-icon">Aa</div><p class="feature-tag">02 / AMÉLIORATION</p><h3>Correction & traduction</h3><p>Repérer les fautes, améliorer la clarté du texte et préparer une version en français ou en arabe.</p></article>
+    <article class="feature"><div class="feature-icon">▤</div><p class="feature-tag">03 / PUBLICATION</p><h3>Édition & impression</h3><p>Découvrir les étapes, comparer des estimations et contacter des éditeurs ou imprimeurs tunisiens.</p></article>
+  </div>
+  <div class="value-line"><strong>Notre valeur ajoutée</strong><span>Un parcours complet adapté au contexte tunisien, des prix transparents et une IA toujours accompagnée par l'humain.</span></div>
+</section>
+
+<section class="section" id="parcours">
+  <div class="section-heading"><p class="eyebrow">03 — LE PARCOURS</p><h2>De l'idée au livre.</h2><p>KTIBLI réunit les étapes essentielles dans un seul parcours simple.</p></div>
+  <div class="steps">
+    <div class="step"><b>01</b><span>Idée</span></div><i>→</i><div class="step"><b>02</b><span>Plan</span></div><i>→</i><div class="step"><b>03</b><span>Écriture</span></div><i>→</i><div class="step"><b>04</b><span>Correction</span></div><i>→</i><div class="step"><b>05</b><span>Traduction</span></div><i>→</i><div class="step"><b>06</b><span>Impression</span></div><i>→</i><div class="step"><b>07</b><span>Vente</span></div>
+  </div>
+</section>
+
+<section class="section ai-section" id="ia">
+  <div class="ai-copy"><p class="eyebrow">04 — APPROCHE IA</p><h2>Une IA utile.<br>Un auteur toujours aux commandes.</h2><p>Nous choisissons une IA d'assistance à l'écriture et à la correction, car elle répond directement aux besoins des auteurs. Elle propose des suggestions ; l'utilisateur décide toujours de les accepter ou non.</p>
+    <ul class="check-list"><li>Gain de temps pour les premières corrections.</li><li>Suggestions de structure et de reformulation.</li><li>Validation humaine avant toute publication.</li></ul>
+    <p class="small-note">Dans cette démonstration, l'assistant ci-contre est une simulation front-end : aucune API d'IA externe n'est connectée.</p>
+  </div>
+  <div class="assistant-card">
+    <div class="assistant-top"><div class="avatar">K</div><div><strong>Assistant KTIBLI</strong><small>Exemple de fonctionnement</small></div><span class="online"></span></div>
+    <label for="draft">Votre phrase ou votre idée</label>
+    <textarea id="draft" rows="4" placeholder="Ex. Je veux écrire une histoire sur une jeune fille qui poursuit ses rêves..."></textarea>
+    <button class="button primary full" id="analyzeBtn">Obtenir une suggestion</button>
+    <div class="suggestion" id="suggestion" aria-live="polite">Votre suggestion apparaîtra ici. Relisez toujours le résultat avant de l'utiliser.</div>
+    <span class="privacy-note">🔒 Exemple local — ne saisissez pas de données personnelles.</span>
+  </div>
+</section>
+
+<section class="section tinted" id="fonctionnement">
+  <div class="section-heading centered"><p class="eyebrow">05 — DONNÉES & OUTILS</p><h2>Comment le service fonctionne.</h2></div>
+  <div class="data-grid">
+    <article><h3>Données nécessaires</h3><p>Texte ou idée fournie volontairement, langue choisie, type de service demandé et préférences de publication. Les coordonnées ne sont demandées que pour répondre à une demande de contact.</p></article>
+    <article><h3>Sources d'information</h3><p>Informations communiquées par les maisons d'édition et imprimeurs partenaires, tarifs qu'ils confirment, ainsi que les règles et ressources publiques tunisiennes à vérifier.</p></article>
+    <article><h3>Outils envisagés</h3><p>Site web responsive, formulaire de contact, base de données sécurisée, outil de traitement de texte et service d'IA via API après validation du fournisseur.</p></article>
+  </div>
+  <p class="disclaimer">Les tarifs, partenaires et informations réglementaires affichés dans une future version devront être vérifiés et mis à jour avant publication.</p>
+</section>
+
+<section class="section">
+  <div class="section-heading"><p class="eyebrow">06 — SCHÉMA DU SYSTÈME</p><h2>Les rôles et les interactions.</h2></div>
+  <div class="flow">
+    <div class="flow-box"><b>Auteur</b><span>Soumet une idée ou un texte</span></div><div class="flow-arrow">↓</div>
+    <div class="flow-box main-flow"><b>Plateforme KTIBLI</b><span>Reçoit la demande et identifie le service</span></div>
+    <div class="flow-split"><div><span class="flow-arrow">↙</span><div class="flow-box"><b>Assistant IA</b><span>Propose plan, correction ou traduction</span></div></div><div><span class="flow-arrow">↘</span><div class="flow-box"><b>Équipe humaine</b><span>Vérifie et accompagne l'auteur</span></div></div></div>
+    <div class="flow-arrow">↓</div><div class="flow-box main-flow"><b>Partenaires locaux</b><span>Éditeur / imprimeur / distributeur</span></div>
+    <div class="flow-arrow">↓</div><div class="flow-result"><b>Résultat</b><span>Un manuscrit amélioré et un parcours de publication mieux préparé.</span></div>
+  </div>
+</section>
+
+<section class="section scenario-section">
+  <div class="section-heading"><p class="eyebrow">07 — SCÉNARIO D'UTILISATION</p><h2>Un exemple concret.</h2></div>
+  <div class="scenario">
+    <div class="scenario-quote">“J'ai une histoire, mais je ne sais pas comment la transformer en livre.”</div>
+    <div class="scenario-content"><p><b>1. L'auteur</b> crée une demande et décrit son idée.</p><p><b>2. KTIBLI</b> lui propose une structure de chapitres avec l'aide de l'assistant IA.</p><p><b>3. L'auteur</b> rédige son texte et utilise les suggestions de correction, qu'il peut accepter ou refuser.</p><p><b>4. L'équipe</b> l'oriente vers des partenaires locaux et des estimations de coûts vérifiées.</p><p><b>5. Le résultat</b> : l'auteur dispose d'un manuscrit mieux préparé et sait quelles étapes suivre pour publier.</p></div>
+  </div>
+</section>
+
+<section class="section tinted" id="ethique">
+  <div class="section-heading centered"><p class="eyebrow">08 — CONTRAINTES & ÉTHIQUE</p><h2>La confiance fait partie du projet.</h2></div>
+  <div class="ethics-grid">
+    <article><span>⚙</span><h3>Contrainte : coût et fiabilité de l'IA</h3><p>Les outils d'IA peuvent être payants et produire des erreurs, notamment en arabe ou en français.</p><b>Mesure :</b><p>Limiter les usages coûteux, tester les résultats sur les deux langues et prévoir une relecture humaine.</p></article>
+    <article><span>⚖</span><h3>Enjeu éthique : confidentialité et propriété du texte</h3><p>Un manuscrit peut être personnel et représenter le travail original de son auteur.</p><b>Mesure :</b><p>Demander le consentement, expliquer l'utilisation des données, limiter leur conservation et ne pas réutiliser les textes sans autorisation.</p></article>
+  </div>
+</section>
+
+<section class="section checklist-section">
+  <div class="section-heading"><p class="eyebrow">09 — CHECKLIST DU CHAPITRE 2</p><h2>Les éléments du projet sont réunis.</h2><p>Chaque point de la checklist finale est relié à une partie de cette présentation.</p></div>
+  <div class="checklist">
+    <div>✓ <span>Problème, cible et solution clairement identifiés</span><small>Section 01</small></div>
+    <div>✓ <span>Trois fonctionnalités et valeur ajoutée définies</span><small>Section 02</small></div>
+    <div>✓ <span>Approche IA adaptée et justifiée</span><small>Section 04</small></div>
+    <div>✓ <span>Données, sources et outils identifiés</span><small>Section 05</small></div>
+    <div>✓ <span>Schéma : entrées, rôles, interactions et résultat</span><small>Section 06</small></div>
+    <div>✓ <span>Scénario concret de fonctionnement</span><small>Section 07</small></div>
+    <div>✓ <span>Mesures face à une contrainte et à un enjeu éthique</span><small>Section 08</small></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div><p class="eyebrow">VOTRE PROJET COMMENCE ICI</p><h2>Et si votre idée<br>devenait un livre ?</h2><p>Présentez-nous votre projet. Cette démonstration affiche une confirmation locale et n'envoie pas encore les données à un serveur.</p></div>
+  <form id="contactForm">
+    <label for="name">Votre nom</label><input id="name" name="name" required placeholder="Nom et prénom">
+    <label for="email">Votre e-mail</label><input id="email" name="email" type="email" required placeholder="exemple@email.com">
+    <label for="project">Parlez-nous de votre idée</label><textarea id="project" name="project" rows="3" required placeholder="Je souhaite écrire un livre sur..."></textarea>
+    <button class="button light full" type="submit">Envoyer ma demande</button><p id="formMessage" class="form-message" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+<footer><a class="logo footer-logo" href="#accueil">KTI<span>BLI</span></a><p>Une idée, des mots, un livre. © 2026 KTIBLI — Projet académique.</p><a href="#accueil">Retour en haut ↑</a></footer>
+  <script>
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
+
+menuToggle.addEventListener("click", () => {
+  navigation.classList.toggle("open");
+});
+
+navigation.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => navigation.classList.remove("open"));
+});
+
+// Démonstration locale : simulation de suggestions, sans API d'IA.
+document.getElementById("analyzeBtn").addEventListener("click", () => {
+  const input = document.getElementById("draft").value.trim();
+  const output = document.getElementById("suggestion");
+
+  if (!input) {
+    output.textContent = "Écrivez d'abord une phrase ou décrivez votre idée.";
+    return;
+  }
+
+  output.textContent =
+    "Suggestion de départ : " + input +
+    "\n\nConseil : identifiez votre personnage principal, son objectif et l'obstacle qu'il doit dépasser. Vous pouvez ensuite organiser votre histoire en introduction, développement et conclusion. Cette proposition est un exemple automatique à vérifier et à retravailler.";
+});
+
+document.getElementById("contactForm").addEventListener("submit", event => {
+  event.preventDefault();
+  const name = document.getElementById("name").value.trim();
+  document.getElementById("formMessage").textContent =
+    `Merci ${name} ! Votre demande a été préparée. Dans cette version démo, elle n'est pas envoyée à un serveur.`;
+  event.target.reset();
+});
+
+  </script>
+</body>
+</html>
